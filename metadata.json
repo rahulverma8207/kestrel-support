@@ -1,0 +1,8 @@
+{
+  "name": "Kestrel Support",
+  "description": "Enterprise AI customer support platform featuring grounded RAG document search, multi-agent routing, human ticket handoff, analytics, and automated LLM evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,17 @@
+services:
+  kestrel-support:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATA_DIR=/app/data
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - APP_URL=${APP_URL:-http://localhost:3000}
+    volumes:
+      - kestrel_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  kestrel_data:
